@@ -34,7 +34,7 @@
 
 These days I'm decompiling reality — turning sensors and social feeds into 4D reconstructions of real life events. This effort has turned into [God's Eye View](https://github.com/bilawalsidhu/gods-eye-view) ([godseyeview.ai](https://godseyeview.ai)), an open source project, and [Halfpixel](https://halfpixel.ai), which is building the collective window through which we see our world.
 
-Every week I experiment with the frontier of AI, graphics, sensing and robotics — sharing it all with a 2.4M+ community that builds on it and takes it further than I could've ever imagined. God's Eye View is just the first — more spatial intelligence tools are on the way.
+Every week I experiment with the frontier of AI, graphics, sensing and robotics — sharing it all with a 2.4M+ community that builds on it and takes it further than I could've ever imagined. God's Eye View is just the beginning — let's build the spatial OS for the physical world.
 
 <table>
   <tr>
