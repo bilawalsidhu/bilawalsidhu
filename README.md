@@ -32,7 +32,7 @@
   <img src="./assets/headers/01-gev-dark.svg" alt="01 · God's Eye View" width="100%" />
 </picture>
 
-These days I'm decompiling reality — turning live public sensors and social feeds into 4D reconstructions of real-life events. That work became [God's Eye View](https://github.com/bilawalsidhu/gods-eye-view) ([godseyeview.ai](https://godseyeview.ai)), an open-source 3D globe fusing flights, ships, satellites, weather, and imagery in your browser, and [Halfpixel](https://halfpixel.ai), the company building the hosted real-world spatial intelligence platform.
+These days I'm decompiling reality — turning sensors and social feeds into 4D reconstructions of real life events. This effort has turned into [God's Eye View](https://github.com/bilawalsidhu/gods-eye-view) ([godseyeview.ai](https://godseyeview.ai)), an open source project, and [Halfpixel](https://halfpixel.ai), which is building the window through which we see our world.
 
 <table>
   <tr>
