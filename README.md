@@ -34,6 +34,8 @@
 
 These days I'm decompiling reality — turning sensors and social feeds into 4D reconstructions of real life events. This effort has turned into [God's Eye View](https://github.com/bilawalsidhu/gods-eye-view) ([godseyeview.ai](https://godseyeview.ai)), an open source project, and [Halfpixel](https://halfpixel.ai), which is building the collective window through which we see our world.
 
+Every week I experiment with the frontier of AI, graphics, sensing and robotics — sharing it all with a 2.4M+ community that builds on it and takes it further than I could've ever imagined. God's Eye View is just the first — more spatial intelligence tools are on the way.
+
 <table>
   <tr>
     <td width="33.3%" valign="top">
@@ -87,9 +89,9 @@ These days I'm decompiling reality — turning sensors and social feeds into 4D 
   <img src="./assets/headers/02-who-dark.svg" alt="02 · Who I am" width="100%" />
 </picture>
 
-I fell in love with merging realities at age 11 and spent a decade at the intersection of spatial computing, geospatial intelligence, and generative media. Every week I experiment at the frontier of AI, graphics, sensing, and robotics — sharing deep dives with technical depth and zero fluff on [YouTube](https://youtube.com/@bilawalsidhu) and [spatialintelligence.ai](https://spatialintelligence.ai).
+I fell in love with merging realities at age 11 and spent a decade at the intersection of spatial computing, geospatial intelligence, and generative media. On the side I curate tech for TED, scout for a16z, and advise teams building with spatial intelligence, world models, and creative AI.
 
-On the side I curate tech for TED, scout for a16z, and advise teams building with spatial intelligence, world models, and creative AI. Perpetually expanding my collection of electric guitars and capturing 3D Gaussian splats wherever I go.
+Perpetually expanding my collection of electric guitars. Capturing 3D Gaussian splats wherever I go. Deep dives with technical depth and zero fluff on [YouTube](https://youtube.com/@bilawalsidhu) and [spatialintelligence.ai](https://spatialintelligence.ai).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/trajectory-dark.svg" />
